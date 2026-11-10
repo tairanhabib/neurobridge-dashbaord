@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 .env.local
 .env.local
+
+.npm-cache-local
+.env
